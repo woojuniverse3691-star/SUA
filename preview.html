@@ -1479,9 +1479,9 @@ function engClock(){
 function engHomeHTML(){
   return `<div class="card"><h2>해야 할 영어 과제</h2><div class="hwlist" id="etodo"></div></div>
     <div class="card"><h2>🔤 혼자 더 공부하기</h2><div class="muted" style="margin:-4px 0 10px">단원을 고르면 공부 방법이 나와요</div>
-    ${ENG_GROUPS.filter(([g]) => g==="theme").map(([g,lab]) => `<details class="egrp" open><summary>${lab}</summary><div class="egrid">${ENG.filter(u => u.g===g).map(u => `<button class="eunit" data-eu="${u.id}"><span class="eic">${u.icon}</span><span>${esc(u.name)}</span>${u.desc ? `<span class="edesc">${esc(u.desc)}</span>` : ""}</button>`).join("")}</div></details>`).join("")}
-    <div class="egrid" style="margin-top:10px">
-    <button class="eunit ph" data-eu="phonics"><span class="eic">🔠</span><span>파닉스</span></button></div></div>
+    <div class="egrid" style="margin-bottom:10px">
+    <button class="eunit ph" data-eu="phonics"><span class="eic">🔠</span><span>파닉스 (알파벳)</span></button></div>
+    ${ENG_GROUPS.filter(([g]) => g==="book").map(([g,lab]) => `<details class="egrp" open><summary>${lab}</summary><div class="egrid">${ENG.filter(u => u.g===g).map(u => `<button class="eunit" data-eu="${u.id}"><span class="eic">${u.icon}</span><span>${esc(u.name)}</span>${u.desc ? `<span class="edesc">${esc(u.desc)}</span>` : ""}</button>`).join("")}</div></details>`).join("")}</div>
     <div class="card"><h2>끝낸 영어 과제</h2><div class="hwlist" id="edone"></div></div>
     <div class="card"><h2>내 영어 기록</h2><div class="hwlist" id="erec"></div></div>`;
 }
